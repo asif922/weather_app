@@ -1,0 +1,5 @@
+timestamp,city,temp,humidity,pressure,wind_speed,weather
+2025-08-25T15:07:25.237616,Kolkata,31.82,64,1000,4.51,overcast clouds
+2025-08-25T15:09:19.319911,Kolkata,31.79,64,1000,4.59,overcast clouds
+2025-08-25T15:12:12.944821,Kolkata,31.79,64,1000,4.59,overcast clouds
+2025-08-25T15:15:25.684968,Kolkata,31.79,64,1000,4.59,overcast clouds

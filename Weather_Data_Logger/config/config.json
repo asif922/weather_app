@@ -1,0 +1,8 @@
+{
+  "api_key": "9dfaec57eefbb8c7606dbd3642ae12aa",
+  "base_url": "https://api.openweathermap.org/data/2.5",
+  "lat": 22.5726,
+  "lon": 88.3639,
+  "units": "metric",
+  "interval_minutes": 5
+}
